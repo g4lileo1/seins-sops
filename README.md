@@ -32,24 +32,27 @@ were reviewed, rewritten, published and then audited against the originals.
 
 ## Install
 
-**As a plugin** (recommended, updates with the repo). In Claude Code:
+Paste this into Claude Code, Codex, or any AI agent that can run commands on your computer. It installs the
+skill for you:
 
 ```text
-/plugin marketplace add g4lileo1/seins-sops
-/plugin install sops@seins-sops
+Install the "sop-make" skill from https://github.com/g4lileo1/seins-sops for me.
+
+1. Download or clone the repo into a temporary folder.
+2. Copy the folder skills/sop-make, with everything inside it (SKILL.md, references/, scripts/), into the
+   folder your app loads skills from:
+   - Claude Code: ~/.claude/skills/sop-make
+   - Codex: ~/.agents/skills/sop-make (older Codex versions: ~/.codex/skills/sop-make)
+   - Any other agent that supports SKILL.md skills: its user-level skills folder
+   If a sop-make folder is already there, replace it with this version.
+3. Check that Python 3 is installed. If Pillow is missing, install it with: python3 -m pip install pillow
+   (it is only used to annotate screenshots).
+4. Delete the temporary folder, confirm where the skill now lives, and tell me if I need to restart the app
+   for it to show up.
+
+If you can't run commands or edit files where I'm talking to you, don't guess: give me step-by-step
+instructions to add this skill myself in the app I'm using.
 ```
-
-**Or as a standalone skill.** Copy the skill folder into your skills directory:
-
-```bash
-git clone https://github.com/g4lileo1/seins-sops.git
-```
-
-```bash
-cp -R seins-sops/skills/sop-make ~/.claude/skills/
-```
-
-The checker needs only Python 3. Screenshot annotation also needs Pillow (`python3 -m pip install pillow`).
 
 ## Use it
 
@@ -61,8 +64,7 @@ even if you never say "SOP":
 - *"We have three old onboarding docs. Replace them with one SOP and tell me what's missing."*
 - *"Revise our setter booking SOP. The CRM renamed a few fields last week."*
 
-You can also call it directly: `/sops:sop-make [task] [role] [tool] [sources] [publish destination]`
-(or `/sop-make …` for the standalone install).
+In Claude Code you can also call it directly: `/sop-make [task] [role] [tool] [sources] [publish destination]`.
 
 Claude drafts locally, checks the draft, and replies with the file paths, each SOP's one-line purpose and the
 open decisions. It publishes to Notion, Google Docs or Claude Docs only when you ask, then reads the
