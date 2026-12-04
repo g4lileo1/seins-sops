@@ -1,0 +1,16 @@
+{
+  "name": "seins-sops",
+  "owner": { "name": "Sein" },
+  "metadata": {
+    "description": "Sein's SOP skills for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "sops",
+      "source": "./",
+      "description": "Write, revise and audit rep-ready SOPs: verb-first steps, exact UI labels, annotated screenshots, checkable KPIs, and a separate review note for the owner.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

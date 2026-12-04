@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+# HTML previews from `sop_tool.py html` and raw captures stay local
+examples/**/*.html
+**/assets/raw/

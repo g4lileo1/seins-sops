@@ -1,0 +1,10 @@
+{
+  "name": "sops",
+  "version": "1.0.0",
+  "description": "Write, revise and audit rep-ready SOPs: verb-first steps, exact UI labels, annotated screenshots, checkable KPIs, and a separate review note for the owner.",
+  "author": { "name": "Sein" },
+  "homepage": "https://github.com/g4lileo1/seins-sops",
+  "repository": "https://github.com/g4lileo1/seins-sops",
+  "license": "MIT",
+  "keywords": ["sop", "process", "documentation", "playbook", "sales", "operations", "training"]
+}
